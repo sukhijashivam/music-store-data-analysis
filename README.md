@@ -256,22 +256,3 @@ Music_Store_BI_Project
 └── README.md
 ```
 
----
-
-## 🚀 Future Enhancements
-
-- Interactive Power BI Dashboard
-- Customer Segmentation Analysis
-- Revenue Forecasting
-- Genre Trend Analysis
-- Artist Performance Dashboard
-
----
-
-## 👨‍💻 Author
-
-**Sravan**
-
-SQL | Data Analytics | Business Intelligence
-
-Built as part of a hands-on SQL data analytics portfolio project focused on transforming raw transactional data into actionable business insights.
